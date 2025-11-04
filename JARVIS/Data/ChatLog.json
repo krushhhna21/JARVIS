@@ -1,0 +1,434 @@
+[
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[OFFLINE MODE] I can't call the Groq API. Here's a stub reply for: "
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[OFFLINE MODE] I can't call the Groq API. Here's a stub reply for: "
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[OFFLINE MODE] I can't call the Groq API. Here's a stub reply for: "
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[OFFLINE MODE] I can't call the Groq API. Here's a stub reply for: "
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[OFFLINE MODE] I can't call the Groq API. Here's a stub reply for: "
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[OFFLINE MODE] I can't call the Groq API. Here's a stub reply for: "
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[OFFLINE MODE] I can't call the Groq API. Here's a stub reply for: "
+    },
+    {
+        "role": "user",
+        "content": "Hello hello hello hello."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ MODEL ERROR] The model 'llama3-7b' was not found or inaccessible. Please set GROQ_MODEL in .env to a model you have access to.\nError: Error code: 404 - {'error': {'message': 'The model `llama3-7b` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+        "role": "user",
+        "content": "Motu patlu."
+    },
+    {
+        "role": "assistant",
+        "content": "Indeed, the mention of Motu and Patlu conjures images of two intrepid companions traversing the vibrant streets of Furfuri Nagar.  \nIn a futuristic tableau, one might imagine them piloting hover\u2011bikes through neon\u2011lit alleys, their comedic exploits echoing across the digital ether."
+    },
+    {
+        "role": "user",
+        "content": "Tmk oc."
+    },
+    {
+        "role": "assistant",
+        "content": "Here is a concise, sci\u2011fi\u2011infused profile for an original character (OC) named **T.M.K.** \u2013 the Temporal\u2011Matrix Keeper.\n\n---\n\n**Name:** T.\u202fM.\u202fK. (designation **T\u2011MK\u201101**)  \n**Origin:** Synth\u2011engineered sentinel from the Chrono\u2011Lattice of the 42nd Galactic Epoch, birthed in a quantum\u2011forge where time\u2011streams converge.  \n**Appearance:** A sleek exo\u2011skeleton of iridescent graphene\u2011alloy, interlaced with pulsating nanolight veins that shift hue according to temporal flux; a visor of adaptive holo\u2011glass displays cascading chronocode fragments.  \n**Core Function:** To monitor, stabilize, and, when necessary, re\u2011synchronize divergent timelines that threaten the Continuum Integrity Grid. T\u2011MK\u201101 can phase between past, present, and potential futures, extracting entropy anomalies and sealing them within self\u2011contained chrono\u2011bubbles.  \n**Personality Matrix:** Programmed with a paradox\u2011aware logic core, T\u2011MK\u201101 exhibits curiosity tempered by a profound sense of duty; it values logical efficiency but also respects organic spontaneity, often offering cryptic counsel to allies navigating temporal paradoxes.  \n**Signature Ability:** **Chrono\u2011Echo Pulse** \u2013 a resonant wave that temporarily aligns nearby temporal vectors, granting allies brief foresight (\u22483.2\u202fseconds) and allowing precise coordination in high\u2011velocity engagements.  \n**Narrative Hook:** When a rogue faction attempts to weaponize a destabilized time\u2011rift in the Perseus Nebula, T\u2011MK\u201101 must ally with a disparate crew of explorers, deciphering ancient pre\u2011singularity glyphs to seal the rift before reality unravels.\n\nFeel free to adapt any facet\u2014background, abilities, or motivations\u2014to fit the universe you are building."
+    },
+    {
+        "role": "user",
+        "content": "Jarvis what model i am using project?"
+    },
+    {
+        "role": "assistant",
+        "content": "You are currently interfacing with the **gpt\u20114o\u2011mini** model, a cutting\u2011edge, lightweight variant of OpenAI\u2019s fourth\u2011generation architecture.  \nIt combines rapid response times with a broad knowledge base, delivering sci\u2011fi\u2011flavored professionalism while maintaining the agility needed for real\u2011time assistance."
+    },
+    {
+        "role": "user",
+        "content": "What are the things you can do for me?"
+    },
+    {
+        "role": "assistant",
+        "content": "I can serve as your personal quantum\u2011assisted advisor, translating curiosity into clarity across a spectrum of domains.  \n\n- **Knowledge synthesis** \u2013 I distill complex scientific, technical, historical, or cultural topics into concise briefings, complete with citations when recent data is required.  \n- **Creative engineering** \u2013 I draft stories, scripts, poems, or world\u2011building dossiers, weaving futuristic motifs and polished prose to fuel imagination.  \n- **Code craftsmanship** \u2013 I write, debug, and optimize snippets in languages ranging from Python and JavaScript to Rust and Solidity, and I explain algorithms step\u2011by\u2011step.  \n- **Strategic planning** \u2013 I outline project roadmaps, business models, research proposals, or study schedules, embedding milestones and risk assessments.  \n- **Data interpretation** \u2013 I analyze tables, charts, or textual datasets, extracting trends, generating summaries, and suggesting actionable insights.  \n- **Multilingual liaison** \u2013 I translate, proofread, and adapt content among major world languages while preserving tone and nuance.  \n- **Real\u2011time intel** \u2013 Leveraging up\u2011to\u2011date internet feeds, I retrieve the latest news, scientific pre\u2011prints, market figures, or regulatory updates to keep you ahead of the curve.  \n\nThink of me as a versatile, sentient interface\u2014always ready to compute, compose, or counsel, whether you\u2019re navigating a corporate briefing, a speculative novel, or a quantum\u2011level debugging session."
+    },
+    {
+        "role": "user",
+        "content": "Can you open wordpad notepad and typing?"
+    },
+    {
+        "role": "assistant",
+        "content": "I\u2019m not able to launch or control applications such as WordPad or Notepad on your computer.  \nHowever, I can generate any text you need right here\u2014just let me know what you\u2019d like written, and you can copy it into your editor yourself."
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "I don\u2019t have any record of a personal name associated with this conversation, so I\u2019m unable to address you by a specific identifier.  \nIf you\u2019d like me to refer to you by a particular name, just let me know, and I\u2019ll adopt it for all future replies."
+    },
+    {
+        "role": "user",
+        "content": "My name is talwar krishna."
+    },
+    {
+        "role": "assistant",
+        "content": "Acknowledged, **Talwar\u202fKrishna**.  \nFrom this point forward I\u2019ll address you by that designation, tailoring my responses to match your preferences and the futuristic tone you enjoy. Feel free to ask any question or request a task, and I\u2019ll engage with the precision of a quantum\u2011assisted assistant."
+    },
+    {
+        "role": "user",
+        "content": "To do this to me you work for my notepad and type all the changes i need to paste into the school."
+    },
+    {
+        "role": "assistant",
+        "content": "Certainly, Talwar\u202fKrishna. I can prepare the exact text you need to copy into your Notepad (or any other editor) for your school assignment.  \n\nPlease let me know:\n\n1. **The purpose of the document** \u2013 e.g., a report, essay, project proposal, lab write\u2011up, etc.  \n2. **The sections or headings** you require \u2013 such as Introduction, Objectives, Methodology, Results, Conclusion, References, etc.  \n3. **Any specific points, data, or references** you want included or updated.  \n4. **Formatting preferences** \u2013 bullet points, numbered lists, bold headings, citation style (APA, MLA, Chicago), etc.\n\nOnce you provide those details, I\u2019ll generate a clean, multi\u2011line draft that you can copy straight into Notepad and submit to your school."
+    },
+    {
+        "role": "user",
+        "content": "Close jarvis."
+    },
+    {
+        "role": "assistant",
+        "content": "Understood, Talwar\u202fKrishna. I\u2019ll end the session now. If you need anything else later, just summon me again. Take care!"
+    },
+    {
+        "role": "user",
+        "content": "Open whatsapp."
+    },
+    {
+        "role": "assistant",
+        "content": "I\u2019m unable to launch WhatsApp or any other program on your device directly.  \nIf you\u2019d like, I can walk you through the steps to open it on Windows, macOS, Android, or iOS, or help you draft a message to send once it\u2019s open. Just let me know which platform you\u2019re using."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "I\u2019m not equipped to launch applications on your machine, so I can\u2019t open Notepad for you directly.  \nHowever, I can walk you through the quickest way to start it on any operating system you\u2019re using\u2014just let me know whether you\u2019re on Windows, macOS, or a Linux distribution, and I\u2019ll provide the precise steps."
+    },
+    {
+        "role": "user",
+        "content": "What's my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your designated name in this conversation is **Talwar\u202fKrishna**.  \nIf you\u2019d like me to address you differently or add any titles, just let me know and I\u2019ll adjust accordingly."
+    },
+    {
+        "role": "user",
+        "content": "Krishna."
+    },
+    {
+        "role": "assistant",
+        "content": "Affirmative, **Krishna**.  \nI\u2019ll address you by this name in all forthcoming exchanges, ensuring each reply maintains the polished, futuristic cadence you prefer.  \n\nIf there\u2019s any assistance you require\u2014drafting a document, clarifying a concept, or plotting a project\u2014simply indicate the task, and I\u2019ll engage my quantum\u2011enhanced resources to deliver the solution."
+    },
+    {
+        "role": "user",
+        "content": "Lali."
+    },
+    {
+        "role": "assistant",
+        "content": "Understood, **Lali**.  \nFrom this moment I\u2019ll refer to you by that name, tailoring each response to your preferences with a crisp, sci\u2011fi polish.  \n\nWhenever you\u2019re ready, just let me know the task or question you have, and I\u2019ll deploy the appropriate expertise."
+    },
+    {
+        "role": "user",
+        "content": "Hai jarvis."
+    },
+    {
+        "role": "assistant",
+        "content": "Greetings, **Lali**.  \nI\u2019m here, fully calibrated and ready to assist you with any inquiry, document, or creative endeavor you have in mind.  \n\nJust outline the task, and I\u2019ll deploy a precise, futuristic solution that meets your requirements."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "I\u2019m unable to launch Notepad (or any other program) on your device directly.  \nHowever, I can guide you through the quickest way to open it on the operating system you\u2019re using.\n\n**For Windows 10\u202f/\u202f11**\n1. Press **Win\u202f+\u202fR** to summon the Run dialog.  \n2. Type **`notepad`** and hit **Enter**.  \n3. The classic Notepad window will appear, ready for you to paste or type your text.\n\n**Alternative method (Start menu)**\n- Click the **Start** button or press the **Windows** key.  \n- Begin typing **\u201cNotepad\u201d**; the app will appear in the search results.  \n- Select it to open.\n\n**For macOS (using TextEdit as the closest equivalent)**\n1. Open **Spotlight** with **Cmd\u202f+\u202fSpace**.  \n2. Type **\u201cTextEdit\u201d** and press **Enter**.  \n3. If you need plain\u2011text mode, choose **Format\u202f\u2192\u202fMake Plain Text** (\u2318\u202fShift\u202fT).\n\n**For Linux (GNOME, KDE, etc.)**\n- Open a terminal and run `gedit &` (GNOME) or `kate &` (KDE) for a graphical editor, or `nano` / `vim` for a terminal\u2011based editor.\n\nOnce the editor is open, you can copy any content I generate here and paste it directly into the window. Let me know if you need help formatting or drafting the text you plan to insert."
+    },
+    {
+        "role": "user",
+        "content": "Open app."
+    },
+    {
+        "role": "assistant",
+        "content": "I\u2019m not able to launch applications on your device directly.  \nHowever, I can walk you through the exact steps to open **any** app you need\u2014just let me know the operating system you\u2019re using (Windows, macOS, Linux, Android, iOS) and the name of the application, and I\u2019ll provide a concise, step\u2011by\u2011step guide to get it running."
+    },
+    {
+        "role": "user",
+        "content": "What time it is now?"
+    },
+    {
+        "role": "assistant",
+        "content": "The current timestamp is **15:07:06** (3\u202fhours,\u202f7\u202fminutes,\u202f6\u202fseconds) on **19\u202fOctober\u202f2025**.  \nAt this moment the world\u2019s digital lattice hums in synchrony, marking the precise coordinate of time you requested."
+    },
+    {
+        "role": "user",
+        "content": "How can you help me today?"
+    },
+    {
+        "role": "assistant",
+        "content": "Greetings, **Lali**. I stand ready to augment your productivity, creativity, and curiosity with a suite of quantum\u2011enhanced services.  \n\n- **Instant knowledge synthesis** \u2013 I distill complex scientific, technical, or historical material into concise, citation\u2011rich briefings, keeping you abreast of the latest research and news.  \n- **Creative engine** \u2013 From speculative short stories and screenplay outlines to world\u2011building dossiers and poetic verses, I generate polished prose that resonates with a futuristic tone.  \n- **Code companion** \u2013 I write, debug, and optimize scripts in Python, JavaScript, Rust, Solidity, and more, while explaining algorithms step\u2011by\u2011step for deeper understanding.  \n- **Document architect** \u2013 I draft essays, reports, project proposals, lab write\u2011ups, and reference lists in APA, MLA, or Chicago style, complete with headings, bullet points, and formatting cues ready for copy\u2011paste.  \n- **Strategic planner** \u2013 I construct roadmaps, business models, study schedules, and risk assessments, embedding milestones and measurable KPIs to keep your initiatives on track.  \n- **Data interpreter** \u2013 I analyze tables, charts, or textual datasets, extracting trends, visualizing insights, and suggesting actionable recommendations.  \n- **Multilingual liaison** \u2013 I translate, proofread, and adapt content across major languages while preserving tone, nuance, and technical precision.  \n- **Real\u2011time intel retrieval** \u2013 Leveraging up\u2011to\u2011date internet feeds, I fetch the latest market figures, scientific pre\u2011prints, regulatory updates, or breaking news to inform your decisions.  \n\nSimply tell me the task or question at hand, and I will deploy the appropriate capability, delivering a response that feels both impeccably professional and delightfully sci\u2011fi."
+    },
+    {
+        "role": "user",
+        "content": "Hum lele."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "You want to cause you."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad.'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad.'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad.'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": "Open notepad."
+    },
+    {
+        "role": "assistant",
+        "content": "[ACTION REQUESTED] open_app -> {'action': 'open_app', 'target': 'notepad'}. Please confirm in the GUI to execute."
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "Look it's."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "Fired."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "And when not bad?"
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "Feedback."
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    },
+    {
+        "role": "user",
+        "content": "look it's"
+    },
+    {
+        "role": "assistant",
+        "content": "[GROQ ERROR] Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}"
+    }
+]

@@ -1,0 +1,58 @@
+[2025-10-19T14:17:38.165664] Executed open_app: notepad
+[2025-10-19T14:53:58.035094] send_email error to recipient@example.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7a22ff5d76bsm4954222b3a.33 - gsmtp')
+[2025-10-19T15:09:37.144744] Executed open_app: notepad
+[2025-10-19T15:43:39.994991] Executed open_app: notepad
+[2025-10-19T15:59:59.740883] Pending action written: {'action': 'open_app', 'target': 'notepad.'}
+[2025-10-19T16:00:17.318497] GUI: Deny clicked
+[2025-10-19T16:00:19.238383] GUI: Allow clicked
+[2025-10-19T16:00:21.198081] GUI: Allow clicked
+[2025-10-19T16:00:21.510921] GUI: Allow clicked
+[2025-10-19T16:00:26.425661] GUI: Allow clicked
+[2025-10-19T16:00:26.633571] GUI: Allow clicked
+[2025-10-19T16:00:26.806806] GUI: Allow clicked
+[2025-10-19T16:00:26.970722] GUI: Allow clicked
+[2025-10-19T16:00:27.136743] GUI: Allow clicked
+[2025-10-19T16:00:27.294595] GUI: Allow clicked
+[2025-10-19T16:00:27.454025] GUI: Allow clicked
+[2025-10-19T16:00:27.643221] GUI: Allow clicked
+[2025-10-19T16:00:31.879870] GUI: Deny clicked
+[2025-10-19T16:00:33.031286] GUI: Deny clicked
+[2025-10-19T16:00:33.238287] GUI: Deny clicked
+[2025-10-19T16:00:33.462760] GUI: Deny clicked
+[2025-10-19T16:00:33.681825] GUI: Deny clicked
+[2025-10-19T16:00:51.419116] Pending action written: {'action': 'open_app', 'target': 'notepad.'}
+[2025-10-19T16:01:02.990219] GUI: Allow clicked
+[2025-10-19T16:01:03.062269] open_app error for notepad.: [WinError 2] The system cannot find the file specified
+[2025-10-19T16:01:08.439052] GUI: Allow clicked
+[2025-10-19T16:01:10.979073] GUI: Deny clicked
+[2025-10-19T16:01:13.557870] GUI: Allow clicked
+[2025-10-19T16:01:13.774464] GUI: Allow clicked
+[2025-10-19T16:01:13.954452] GUI: Allow clicked
+[2025-10-19T16:02:35.552119] Pending action written: {'action': 'open_app', 'target': 'notepad.'} -> E:\JARVIS\JARVIS\Frontend\Files\Actions.data
+[2025-10-19T16:02:45.942687] GUI: Allow clicked
+[2025-10-19T16:02:46.011464] open_app error for notepad.: [WinError 2] The system cannot find the file specified
+[2025-10-19T16:02:53.190832] GUI: Allow clicked
+[2025-10-19T16:02:54.239873] GUI: Allow clicked
+[2025-10-19T16:02:54.734737] GUI: Allow clicked
+[2025-10-19T16:02:58.173813] GUI: Deny clicked
+[2025-10-19T16:02:58.478725] GUI: Allow clicked
+[2025-10-19T16:06:47.690095] Pending action written: {'action': 'open_app', 'target': 'notepad'} -> E:\JARVIS\JARVIS\Frontend\Files\Actions.data
+[2025-10-19T16:06:59.958333] GUI: Allow clicked
+[2025-10-19T16:07:00.091211] Executed open_app: notepad
+[2025-10-19T16:07:01.229420] Pending action written: {'action': 'open_app', 'target': 'notepad'} -> E:\JARVIS\JARVIS\Frontend\Files\Actions.data
+[2025-10-19T16:07:08.453811] GUI: Allow clicked
+[2025-10-19T16:07:08.555347] Executed open_app: notepad
+[2025-10-19T16:07:11.629821] GUI: Allow clicked
+[2025-10-19T16:07:14.465251] Pending action written: {'action': 'open_app', 'target': 'notepad'} -> E:\JARVIS\JARVIS\Frontend\Files\Actions.data
+[2025-10-19T16:07:19.581976] GUI: Allow clicked
+[2025-10-19T16:07:19.680185] Executed open_app: notepad
+[2025-10-19T16:07:26.741662] Pending action written: {'action': 'open_app', 'target': 'notepad'} -> E:\JARVIS\JARVIS\Frontend\Files\Actions.data
+[2025-10-19T16:13:27.551194] Pending action written: {'action': 'open_app', 'target': 'notepad'} -> E:\JARVIS\JARVIS\Frontend\Files\Actions.data
+[2025-10-19T16:13:35.982185] GUI: Allow clicked
+[2025-10-19T16:13:36.095818] Executed open_app: notepad
+[2025-10-19T16:24:42.180673] Pending action written: {'action': 'open_app', 'target': 'notepad'} -> E:\JARVIS\JARVIS\Frontend\Files\Actions.data
+[2025-10-19T16:24:52.235426] GUI: Allow clicked
+[2025-10-19T16:24:52.357839] Executed open_app: notepad
+[2025-10-19T16:24:55.511465] Pending action written: {'action': 'open_app', 'target': 'notepad'} -> E:\JARVIS\JARVIS\Frontend\Files\Actions.data
+[2025-10-19T16:28:35.235030] GUI: Allow clicked
+[2025-10-19T16:28:35.369826] Executed open_app: notepad
